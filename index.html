@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, noarchive">
+  <meta name="description" content="Apresentação institucional do Impre$$, projeto interno da Lubrileste para ordens de serviço.">
+  <title>Impre$$ | Lubrileste</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="header">
+    <div class="wrap head-inner">
+      <a href="index.html" class="brand" aria-label="ImpreSS — início"><img src="assets/logo.webp" width="41" height="41" alt=""><span>Impre<span>$$</span></span></a>
+      <div class="controls">
+        <nav aria-label="Navegação principal"><a href="index.html" aria-current="page">Início</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></nav>
+        <button type="button" id="theme-toggle" aria-label="Alternar aparência"><span aria-hidden="true" class="theme-symbol">☾</span><span class="theme-label">Escuro</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="conteudo" class="wrap">
+
+    <section class="hero" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="eyebrow">Projeto interno · Lubrileste</p>
+        <h1 id="titulo">Ordens de serviço,<br>do papel ao digital.</h1>
+        <p>O Impre$$ organiza documentos de atendimento e facilita a entrega da via do cliente, reduzindo impressões desnecessárias na rotina da Lubrileste.</p>
+        <a class="cta" href="#empresa">Sobre a empresa <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art"><img src="assets/logo.webp" alt="Logotipo Impre$$" width="256" height="256"></div>
+    </section>
+    <section class="section" aria-labelledby="funcionalidades">
+      <h2 id="funcionalidades">O que o Impre$$ faz</h2>
+      <div class="cards">
+        <article class="card"><div class="mark" aria-hidden="true">▤</div><h3>Organização de OS</h3><p>Identifica documentos PDF em uma pasta de trabalho e apresenta informações para conferência pelo atendente.</p></article>
+        <article class="card"><div class="mark" aria-hidden="true">↗</div><h3>Entrega digital</h3><p>Facilita a abertura da conversa no WhatsApp. A equipe confere o destinatário, anexa e envia o PDF manualmente.</p></article>
+        <article class="card"><div class="mark" aria-hidden="true">$</div><h3>Controle de impressão</h3><p>Auxilia a impressão de vias e o acompanhamento estimado de economia de papel e toner, com ajustes financeiros protegidos.</p></article>
+      </div>
+      <p class="status">Aplicativo desktop para uso interno. A integração com a API oficial do WhatsApp está em avaliação e ainda não está em operação.</p>
+    </section>
+    <section class="section identity" id="empresa" aria-labelledby="empresa-titulo">
+      <div><h2 id="empresa-titulo">Identificação institucional</h2><p class="subtle">Projeto de gestão de documentos utilizado na operação da Lubrileste, em Governador Valadares, Minas Gerais.</p></div>
+      <dl>
+        <div><dt>Razão social</dt><dd data-config="empresa">Lubrileste LTDA</dd></div>
+        <div><dt>CNPJ</dt><dd data-config="cnpj">A informar</dd></div>
+        <div class="full"><dt>Endereço comercial</dt><dd data-config="endereco">A informar</dd><dd data-config="cidade">Governador Valadares – MG, Brasil</dd></div>
+        <div><dt>E-mail institucional</dt><dd data-config="email">A informar</dd></div>
+        <div><dt>Telefone comercial</dt><dd data-config="telefone">A informar</dd></div>
+      </dl>
+    </section>
+    <p class="notice" data-draft>Prévia institucional: dados e documentos em revisão antes da publicação.</p>
+
+  </main>
+  <footer><div class="wrap foot"><p>Impre$$ · <span data-config="empresa">Lubrileste LTDA</span></p><div class="foot-links"><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a><a href="index.html#empresa">Contato institucional</a></div></div></footer>
+  <noscript><p class="wrap notice">Ative o JavaScript para exibir os dados institucionais configurados e alternar a aparência.</p></noscript>
+</body>
+</html>
